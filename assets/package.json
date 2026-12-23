@@ -1,0 +1,7 @@
+{
+  "name": "@wexample/symfony-zdog",
+  "version": "1.0.0",
+  "peerDependencies": {
+    "@wexample/js-zdog": "*"
+  }
+}

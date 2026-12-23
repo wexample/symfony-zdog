@@ -1,0 +1,7 @@
+{%- extends '@WexampleSymfonyDesignSystemBundle/components/_abstract/vue/vue.vue.twig' -%}
+
+{#- Its size is the scene's, its drawing whole in whatever holds it — a card's
+    picture, a band. -#}
+{%- block vue_body -%}
+    <svg ref="svg" class="zdog-scene" role="img" :aria-label="label || null" preserveAspectRatio="xMidYMid meet"></svg>
+{%- endblock -%}
