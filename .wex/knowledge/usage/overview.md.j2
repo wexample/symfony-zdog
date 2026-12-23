@@ -3,16 +3,16 @@
 The vue component drawing a Zdog scene — its format and its drawing are
 `@wexample/js-zdog`'s, which the application installs beside this bundle.
 
-```twig
+{% raw %}```twig
 {{ vue(render_pass, '@WexampleSymfonyZdogBundle/vue/zdog-scene', { scene: project.cover, label: project.title }) }}
-```
+```{% endraw %}
 
 In another vue component, required by its template and named among its
 components:
 
-```twig
+{% raw %}```twig
 {{- vue_require(render_pass, '@WexampleSymfonyZdogBundle/vue/zdog-scene') -}}
-```
+```{% endraw %}
 
 ```js
 import ZdogScene from '@wexample/symfony-zdog/vue/zdog-scene.vue';
