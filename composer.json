@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-zdog",
   "description": "Zdog scenes in a Symfony page: the vue component drawing one (js-zdog)",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -17,7 +17,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=63.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
     "wexample/symfony-loader": ">=39.0.0"
   },
   "require-dev": {
