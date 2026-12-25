@@ -22,7 +22,7 @@ import ZdogScene from '@wexample/symfony-zdog/vue/zdog-scene.vue';
 |---|---|---|
 | `scene` | object | The scene, as `@wexample/js-zdog/schema/zdog-scene.schema.json` says. |
 | `label` | string | What it shows, for whoever cannot see it. |
-| `draggable` | bool | Turned by hand. Never over a link, where the drag would be a click. |
+| `draggable` | bool, `horizontal` | Turned by hand — every way, or round its upright axis alone (`horizontal`), the page still scrolling under a finger. Never over a link, where the drag would be a click. |
 | `background` | bool, `true` | The scene's own background; `false` where it is laid over a surface of its own — a card's. |
 
 The svg fills what holds it, the scene drawn whole in it.

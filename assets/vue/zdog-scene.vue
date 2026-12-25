@@ -17,9 +17,11 @@ export default {
       type: String,
       default: ''
     },
-    // Turned by hand: never over a link, where the drag would be a click.
+    // Turned by hand — every way (true), or round its upright axis alone
+    // (`horizontal`), the page still scrolling under a finger. Never over a
+    // link, where the drag would be a click.
     draggable: {
-      type: Boolean,
+      type: [Boolean, String],
       default: false
     },
     // The scene's own background; off where it is laid over a surface of its
