@@ -1,6 +1,6 @@
 # symfony-zdog
 
-Version: 2.0.0
+Version: 3.0.0
 
 Zdog scenes in a Symfony page: the vue component drawing one (js-zdog)
 
