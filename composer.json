@@ -16,6 +16,7 @@
   },
   "require": {
     "php": ">=8.5",
+    "doctrine/orm": ">=2.14",
     "wexample/symfony-design-system": ">=64.0.0",
     "wexample/symfony-helpers": ">=21.0.0",
     "wexample/symfony-loader": ">=40.0.0"

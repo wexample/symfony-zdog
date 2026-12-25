@@ -26,3 +26,20 @@ import ZdogScene from '@wexample/symfony-zdog/vue/zdog-scene.vue';
 | `background` | bool, `true` | The scene's own background; `false` where it is laid over a surface of its own — a card's. |
 
 The svg fills what holds it, the scene drawn whole in it.
+
+## Kept on an entity
+
+An entity whose picture is drawn rather than shown keeps its scene as JSON
+with `ZdogCoverEntityTrait` (`zdogCover`, column `zdog_cover`), and says so with
+`ZdogCoverEntityInterface`:
+
+```php
+class Article extends AbstractArticle implements ZdogCoverEntityInterface
+{
+    use ZdogCoverEntityTrait;
+}
+```
+
+```twig
+{{ vue(render_pass, '@WexampleSymfonyZdogBundle/vue/zdog-scene', { scene: article.zdogCover }) }}
+```
