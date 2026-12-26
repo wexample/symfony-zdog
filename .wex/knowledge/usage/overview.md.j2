@@ -40,6 +40,6 @@ class Article extends AbstractArticle implements ZdogCoverEntityInterface
 }
 ```
 
-```twig
+{% raw %}```twig
 {{ vue(render_pass, '@WexampleSymfonyZdogBundle/vue/zdog-scene', { scene: article.zdogCover }) }}
-```
+```{% endraw %}
